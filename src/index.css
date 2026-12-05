@@ -1,0 +1,175 @@
+
+/* MOVIE POSTER */
+.movie-poster {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 15px 15px 0 0;
+}
+
+.poster-placeholder {
+  width: 100%;
+  height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e2e8f0;
+  color: #64748b;
+  font-size: 20px;
+  border-radius: 15px 15px 0 0;
+}
+
+.details-poster {
+  width: 100%;
+  max-width: 420px;
+  height: 520px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.details-placeholder {
+  height: 400px;
+  border-radius: 12px;
+}
+
+.poster-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.poster-preview img {
+  width: 180px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* FAVOURITE BUTTON */
+.favorite-btn {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.favorite-btn:hover {
+  transform: scale(1.2);
+}
+
+/* THEME BUTTON */
+.theme-btn {
+  background: #ffffff;
+  color: #243b55;
+  border: 1px solid #ddd;
+}
+
+.theme-btn:hover {
+  background: #e9ecef;
+}
+
+/* LIGHT THEME */
+.light-mode {
+  background: #f1f3f8;
+  color: #212529;
+  min-height: 100vh;
+}
+
+.light-mode .card {
+  background: #ffffff;
+  color: #212529;
+}
+
+.light-mode .form-control,
+.light-mode .form-select {
+  background-color: #ffffff;
+  color: #212529;
+}
+
+/* DARK THEME */
+.dark-mode {
+  background: #121826;
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+.dark-mode .navbar {
+  background: #080d18 !important;
+}
+
+.dark-mode .card {
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #334155 !important;
+}
+
+.dark-mode .form-control,
+.dark-mode .form-select {
+  background: #273449;
+  color: #ffffff;
+  border-color: #475569;
+}
+
+.dark-mode .form-control::placeholder {
+  color: #cbd5e1;
+}
+
+.dark-mode .form-label {
+  color: #f8fafc;
+}
+
+.dark-mode .card-text {
+  color: #cbd5e1;
+}
+
+.dark-mode .movie-link {
+  color: #93c5fd;
+}
+
+.dark-mode .text-muted {
+  color: #cbd5e1 !important;
+}
+
+.dark-mode .text-secondary {
+  color: #94a3b8 !important;
+}
+
+.dark-mode .theme-btn {
+  background: #334155;
+  color: #ffffff;
+  border-color: #64748b;
+}
+
+.dark-mode .poster-placeholder {
+  background: #334155;
+  color: #ffffff;
+}
+
+.dark-mode .movie-section .form-control:focus,
+.dark-mode .movie-section .form-select:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 5px rgba(96, 165, 250, 0.4);
+}
+
+/* RESPONSIVE POSTERS */
+@media (max-width: 768px) {
+
+  .movie-poster {
+    height: 280px;
+  }
+
+  .details-poster {
+    height: 400px;
+  }
+
+  .movie-details-container {
+    padding: 10px;
+  }
+
+  .details-placeholder {
+    height: 300px;
+  }
+}
